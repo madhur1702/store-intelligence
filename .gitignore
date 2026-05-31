@@ -1,0 +1,9 @@
+data/videos/
+data/events/events.db
+.env
+__pycache__/
+*.pyc
+*.pyo
+yolov8n.pt
+*.pt
+.DS_Store
