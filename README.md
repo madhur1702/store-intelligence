@@ -7,7 +7,7 @@ An end-to-end AI-powered store analytics system built from raw CCTV footage.
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/store-intelligence.git
+git clone https://github.com/madhur1702/store-intelligence.git
 cd store-intelligence
 
 # Add your video files to data/videos/
